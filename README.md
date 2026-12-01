@@ -36,11 +36,13 @@ Fire-and-Smoke-Classification-CNN-ViT/
 ├── LICENSE
 │
 ├── notebooks/
+|   ├── README.md
 │   ├── Stage-1.ipynb
 │   ├── Stage-2.ipynb
 │   └── Stage-3-Hybrid.ipynb
 │
 └── results/
+    ├── README.md
     ├── confusion matrices
     ├── ROC curves
     ├── accuracy and loss curves
